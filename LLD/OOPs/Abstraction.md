@@ -96,5 +96,3 @@ Clients use `Car*` pointers with inherited classes to use the operations, withou
   - Ease of maintenance
   - Code Reuse: multiple concrete classes can use the same abstract class.
   - Reduced complexity.
-
----

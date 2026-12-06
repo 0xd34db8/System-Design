@@ -1,6 +1,6 @@
-### Why did we reach OOPs:
+# Why did we reach OOPs:
 
-**Early languages:**
+## Early languages
 
 - **Machine Language (Binary):**
   - Direct CPU instructions in 0s & 1s
@@ -28,7 +28,7 @@
   - **Data security gaps:** no built-in access control. Everything is global.
   - **Reusability & Scalability:** Functions alone can't enforce consistent interfaces or safe extension.
 
-### 3) Object Oriented Programming:
+### Object Oriented Programming:
 
 - **Core Idea:** Model your application as **interacting objects**, mirroring real world
 - Natural mapping of domain concepts (User, Car, Ride)
@@ -46,6 +46,9 @@
 
 ---
 
-## Parts of OOPS:
+## Parts of OOPs:
 
 - Abstraction
+- Encapsulation
+- Inheritance
+- Polymorphism

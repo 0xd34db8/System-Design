@@ -4,8 +4,10 @@
 
 **Ans.** The design of the internal `skeleton` of an application by identifying classes/objects, their relationships, data flows and how DSA solutions plug into this structure.
 
-- **DSA:** Solves isolated problems ('find the shortest path in an array')
-- **LLD:** Determines which objects exist in the system and how they interact, then applies DSA.
+| **DSA**                                 | **LLD**                                                                               |
+| --------------------------------------- | ------------------------------------------------------------------------------------- |
+| Solves isolated problems.               | Determines which objects exist in the system and how they interact, then applies DSA. |
+| Eg: Find the shortest path in an array. |                                                                                       |
 
 **eg:** Building "Quick Ride" ride-booking app.
 
@@ -35,14 +37,14 @@
 
 ### LLD vs HLD:
 
-**HLD ->**
+| DSA     | LLD (Skeleton)                                                                           | HLD (Architecture)                                             |
+| :------ | :--------------------------------------------------------------------------------------- | :------------------------------------------------------------- |
+| (Brain) | <br>• Object models<br>• Class diagrams<br>• Code Organization<br>• application of algos | <br>infrastructure,<br>tech stack,<br>DBs,<br>Servers,<br>cost |
+
+**HLD**
 
 - focuses on system architecture, not code structure
 - Tech Stack (choice of language/framework)
 - Database: SQL/NoSQL/Hybrid
 - Server Scaling & Deployment: Auto scaling, load balancers, cost optimization on AWS/GCP
 - Cost considerations: Minimizing cloud/server expenses per load.
-
-| DSA      | LLD                                                                                                 | HLD                                                                            |
-| :------- | :-------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
-| -> Brain | -> Skeleton<br>• Object models<br>• Class diagrams<br>• Code Organization<br>• application of algos | -> Architecture,<br>infrastructure,<br>tech stack,<br>DBs,<br>Servers,<br>cost |
